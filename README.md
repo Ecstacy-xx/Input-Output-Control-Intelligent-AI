@@ -15,15 +15,15 @@ ESP32	GPIO 2	GPIO 4.
 The LED is connected in series with a 220 Ω resistor. Refer to the circuit screenshots and the project report for the documented arrangements.
 
 Repository contents
-                          `Arduino/arduino.ino` – Arduino Uno program.
-       `ESP32/esp32.ino` – ESP32 program.
-`Images/` – Images extracted from the submitted report, including Wokwi interface, component, circuit, code and simulation screenshots.
-`Project-Report.docx` – Editable project report.
-`Project-Report.pdf` – PDF copy of the report.
-Simulation
-The circuits were created and tested using the Wokwi online simulator: https://wokwi.com
-Wokwi project links: Add the share links for the final Arduino and ESP32 simulations here.
+                          `Arduino.ino` – Arduino Uno program.
+       `Esp32.ino` – ESP32 program.
+`Circuit and Code` – Images extracted from the submitted report, including Wokwi interface, component, circuit, code and simulation screenshots.
+`Project Report.pdf` – PDF copy of the report.
+
+Simulation    
+                                      The circuits were created and tested using the Wokwi online simulator: https://wokwi.com.
+The Wokwi project links are: For Arduino; (https://wokwi.com/projects/482071413005125633). For ESP32; https://wokwi.com/projects/482072127695751169
+
 Report
-See `Project-Report.pdf` for the procedure, screenshots, challenges encountered and results. The editable Word version is also included.
-Note
-The `.ino` files in this repository have been transcribed from the code screenshots in the submitted report. Check them against the final Wokwi sketches before publishing. The report contains circuit screenshots; native Wokwi `diagram.json` exports have not been included because they were not supplied separately.
+See `Project-Report.pdf` for the procedure, screenshots, challenges encountered and results. 
+The `.ino` files in this repository have been transcribed from the code screenshots in the submitted report. Check them against the final Wokwi sketches before publishing. 
